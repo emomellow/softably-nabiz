@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>$(DEVELOPMENT_LANGUAGE)</string>
+    <key>CFBundleDisplayName</key>
+    <string>Softably Nabız</string>
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundleIdentifier</key>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>softably_nabiz</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>$(FLUTTER_BUILD_NAME)</string>
+    <key>CFBundleSignature</key>
+    <string>????</string>
+    <key>CFBundleVersion</key>
+    <string>$(FLUTTER_BUILD_NUMBER)</string>
+    <key>LSRequiresIPhoneOS</key>
+    <true/>
+    <key>UILaunchStoryboardName</key>
+    <string>LaunchScreen</string>
+    <key>UIMainStoryboardFile</key>
+    <string>Main</string>
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+    </array>
+    <key>UISupportedInterfaceOrientations~ipad</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+        <string>UIInterfaceOrientationPortraitUpsideDown</string>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    <key>CADisableMinimumFrameDurationOnPhone</key>
+    <true/>
+    <key>UIApplicationSupportsIndirectInputEvents</key>
+    <true/>
+
+    <key>NSMotionUsageDescription</key>
+    <string>Günlük adım sayınızı takip etmek ve spor aktivitelerinizi analiz edebilmek için hareket sensörü izni gereklidir.</string>
+
+    <key>NSCameraUsageDescription</key>
+    <string>Tahlil, reçete ve rapor fotoğraflarını dijital kasanıza çekebilmeniz için kamera izni gereklidir.</string>
+
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>Galerinizdeki mevcut tıbbi belgeleri uygulamaya güvenli şekilde kaydedebilmeniz için izin gereklidir.</string>
+
+    <key>NSContactsUsageDescription</key>
+    <string>Acil durumlarda tek tıkla ulaşılacak kişiyi rehberinizden kolayca seçebilmeniz için izin gereklidir.</string>
+
+    <key>PermissionGroupNotification</key>
+    <string>İlaç saatlerinizi ve sağlık randevularınızı hatırlatabilmemiz için bildirim izni gereklidir.</string>
+
+</dict>
+</plist>

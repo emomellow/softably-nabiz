@@ -1,0 +1,62 @@
+name: softably_nabiz
+description: "Softably Nabız - Aile odaklı sağlık ve takip uygulaması."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.10.7 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  
+  # --- Sağlık Uygulaması Temel Paketleri ---
+  flutter_local_notifications: ^19.5.0 # Hatırlatıcı bildirimler
+  intl: ^0.20.2                        # Tarih ve saat formatları
+  jiffy: ^6.3.1                        # Spor verileri için gelişmiş tarih yönetimi
+  table_calendar: ^3.2.0               # Takvim görünümü
+  shared_preferences: ^2.5.4           # Lokal veri saklama
+  font_awesome_flutter: ^10.12.0       # Medikal ikonlar
+  provider: ^6.1.5                     # Durum yönetimi (State Management)
+  google_fonts: ^6.2.1                 # Profesyonel yazı tipleri
+  timezone: ^0.10.1                    # Bildirim zamanlaması
+  
+  # --- Spor ve Adım Sayar ---
+  pedometer: ^4.0.1                    # Donanımsal adım sayar sensörü
+  
+  # --- Analiz, Raporlama ve Dosya Yönetimi ---
+  fl_chart: ^1.1.1                     # Sağlık grafikleri
+  pdf: ^3.11.3                         # PDF Rapor oluşturma
+  printing: ^5.14.2                    # PDF yazdırma/önizleme
+  path_provider: ^2.1.5                # Cihaz dosya yolları
+  image_picker: ^1.1.2                 # Belge kasası için fotoğraf çekimi/seçimi
+  
+  # --- Acil Durum ve Paylaşım ---
+  permission_handler: ^12.0.1          # Bildirim, Rehber, Kamera ve Aktivite izinleri
+  share_plus: ^12.0.1                  # SOS Mesajı paylaşımı
+  flutter_contacts: ^1.1.9+2           # Rehberden acil durum kişisi seçme
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  # --- Uygulama İkonu Oluşturucu ---
+  flutter_launcher_icons: ^0.14.4      # Güncel versiyona çekildi
+
+# --- Uygulama İkonu Ayarları ---
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: true
+  image_path: "assets/Nabiz-Remove.png"
+  adaptive_icon_background: "#F4F7FA"
+  adaptive_icon_foreground: "assets/Nabiz-Remove.png"
+
+flutter:
+  uses-material-design: true
+
+  # --- Görsel Varlıklar ---
+  assets:
+    - assets/Nabiz-Remove.png
